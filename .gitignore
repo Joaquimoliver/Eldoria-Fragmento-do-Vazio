@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Saves e Dados do Jogador (Muito importante para Eldoria)
+saves/
+*.json
+
+# Ambientes Virtuais
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
